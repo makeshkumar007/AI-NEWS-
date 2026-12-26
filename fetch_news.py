@@ -6,8 +6,10 @@ Uses only the Python standard library, so there is nothing to install.
 """
 import html
 import json
+import os
 import re
 import sys
+import urllib.parse
 import urllib.request
 import xml.etree.ElementTree as ET
 from datetime import datetime, timedelta, timezone
@@ -28,6 +30,12 @@ MAX_AGE = timedelta(hours=48)   # ignore anything older than this
 SUMMARY_CHARS = 220             # short excerpt only; the full story is at the link
 OUT_FILE = "news.json"
 USER_AGENT = "AI-News-Daily/1.0 (personal project)"
+IST = timezone(timedelta(hours=5, minutes=30))
+GOOGLE_TRANSLATE_URL = "https://translation.googleapis.com/language/translate/v2"  # needs GOOGLE_TRANSLATE_API_KEY
+TA_MONTHS = [
+    "ஜனவரி", "பிப்ரவரி", "மார்ச்", "ஏப்ரல்", "மே", "ஜூன்",
+    "ஜூலை", "ஆகஸ்ட்", "செப்டம்பர்", "அக்டோபர்", "நவம்பர்", "டிசம்பர்",
+]
 
 ATOM_NS = "{http://www.w3.org/2005/Atom}"
 DC_NS = "{http://purl.org/dc/elements/1.1/}"
@@ -119,6 +127,45 @@ def collect(source, data, cutoff):
     return stories
 
 
+def translate_to_tamil(items):
+    """Translate title and summary to Tamil with Google Cloud Translation.
+
+    Only runs when the GOOGLE_TRANSLATE_API_KEY secret is set. If the key is
+    missing or the call fails, the English text is kept and the daily update
+    still works.
+    """
+    key = os.environ.get("GOOGLE_TRANSLATE_API_KEY", "").strip()
+    if not key or not items:
+        return items
+
+    # One request: all titles first, then all summaries.
+    texts = [s["title"] for s in items] + [s["summary"] for s in items]
+    body = json.dumps({"q": texts, "target": "ta", "format": "text"}).encode("utf-8")
+    url = GOOGLE_TRANSLATE_URL + "?" + urllib.parse.urlencode({"key": key})
+    req = urllib.request.Request(
+        url,
+        data=body,
+        headers={"Content-Type": "application/json; charset=utf-8", "User-Agent": USER_AGENT},
+    )
+    try:
+        with urllib.request.urlopen(req, timeout=60) as resp:
+            reply = json.loads(resp.read().decode("utf-8"))
+        translated = [t["translatedText"] for t in reply["data"]["translations"]]
+        if len(translated) != len(texts):
+            raise ValueError("translation count does not match")
+        titles, summaries = translated[: len(items)], translated[len(items):]
+        # Build all new values first, so a failed call cannot half-update the list.
+        pairs = [(html.unescape(t).strip(), html.unescape(s).strip())
+                 for t, s in zip(titles, summaries)]
+        for story, (title, summary) in zip(items, pairs):
+            story["title"] = title or story["title"]
+            story["summary"] = summary or story["summary"]
+        print(f"Translated {len(items)} stories to Tamil")
+    except Exception as exc:
+        print(f"Tamil translation skipped, keeping English ({exc})", file=sys.stderr)
+    return items
+
+
 def main():
     cutoff = datetime.now(timezone.utc) - MAX_AGE
     stories = []
@@ -147,9 +194,10 @@ def main():
         print("No stories found. Keeping the existing news.json.", file=sys.stderr)
         return 1
 
-    now = datetime.now(timezone.utc)
+    unique = translate_to_tamil(unique)
+    now_ist = datetime.now(IST)
     payload = {
-        "updated": now.strftime("%d %b %Y"),
+        "updated": f"{now_ist.day} {TA_MONTHS[now_ist.month - 1]} {now_ist.year}",
         "items": unique,
     }
     with open(OUT_FILE, "w", encoding="utf-8") as f:
