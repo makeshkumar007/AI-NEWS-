@@ -1,15 +1,15 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="ta">
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#0f172a">
 <meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="AI News">
+<meta name="apple-mobile-web-app-title" content="AI செய்திகள்">
 <link rel="manifest" href="manifest.json">
 <link rel="icon" href="icon-192.png">
 <link rel="apple-touch-icon" href="icon-512.png">
-<title>AI News Daily</title>
+<title>AI செய்திகள்</title>
 <style>
   :root {
     --bg: #f8fafc; --card: #ffffff; --text: #0f172a;
@@ -42,14 +42,12 @@
   }
   .tag {
     display: inline-block;
-    font-size: 0.75rem;
+    font-size: 0.8rem;
     font-weight: 600;
     color: var(--accent);
-    text-transform: uppercase;
-    letter-spacing: 0.04em;
   }
-  .card h2 { font-size: 1.05rem; margin: 6px 0; line-height: 1.35; }
-  .card p { margin: 0 0 8px; line-height: 1.5; font-size: 0.95rem; }
+  .card h2 { font-size: 1.05rem; margin: 6px 0; line-height: 1.5; }
+  .card p { margin: 0 0 8px; line-height: 1.6; font-size: 0.95rem; }
   .source { font-size: 0.8rem; color: var(--muted); }
   .source a { color: var(--accent); }
   .empty { color: var(--muted); text-align: center; padding: 40px 0; }
@@ -58,21 +56,21 @@
     font-size: 0.8rem;
     text-align: center;
     margin-top: 20px;
-    line-height: 1.5;
+    line-height: 1.6;
   }
 </style>
 </head>
 <body>
 <header>
-  <h1>AI News Daily</h1>
-  <div class="date" id="date">Loading...</div>
+  <h1>AI செய்திகள்</h1>
+  <div class="date" id="date">ஏற்றப்படுகிறது...</div>
 </header>
 
 <main id="list"></main>
 
 <footer>
-  Updates automatically every morning (8 AM IST).<br>
-  To install on Android: Chrome menu, then "Add to Home screen".
+  ஒவ்வொரு நாளும் காலை 8 மணிக்கு (IST) தானாகப் புதுப்பிக்கப்படும்.<br>
+  Android-இல் நிறுவ: Chrome மெனு (⋮) → "Add to Home screen".
 </footer>
 
 <script>
@@ -84,7 +82,7 @@
     if (!items || items.length === 0) {
       const empty = document.createElement("p");
       empty.className = "empty";
-      empty.textContent = "No recent stories yet. Check back later.";
+      empty.textContent = "இப்போது செய்திகள் இல்லை. பின்னர் பார்க்கவும்.";
       list.appendChild(empty);
       return;
     }
@@ -127,11 +125,11 @@
       return res.json();
     })
     .then(function (data) {
-      dateEl.textContent = "Updated " + data.updated;
+      dateEl.textContent = "புதுப்பிக்கப்பட்டது: " + data.updated;
       render(data.items);
     })
     .catch(function () {
-      dateEl.textContent = "Could not load news. Try again later.";
+      dateEl.textContent = "செய்திகளை ஏற்ற முடியவில்லை. பின்னர் முயற்சிக்கவும்.";
     });
 
   if ("serviceWorker" in navigator) {

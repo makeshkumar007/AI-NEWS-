@@ -1,7 +1,8 @@
 {
-  "name": "AI News Daily",
-  "short_name": "AI News",
-  "description": "Daily AI news in one place.",
+  "name": "AI செய்திகள்",
+  "short_name": "AI செய்தி",
+  "description": "ஒவ்வொரு நாளும் AI செய்திகள், ஓரிடத்தில்.",
+  "lang": "ta",
   "start_url": "./index.html",
   "scope": "./",
   "display": "standalone",

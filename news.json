@@ -1,87 +1,87 @@
 {
-  "updated": "26 Dec 2026",
+  "updated": "26 டிசம்பர் 2026",
   "items": [
     {
-      "tag": "Policy",
-      "title": "Altman calls for a federal AI agency",
-      "summary": "OpenAI's Sam Altman suggested a federal agency that would limit the most capable AI systems, which could cause catastrophic harm.",
-      "source": "AI Weekly, 24 Dec 2026",
+      "tag": "கொள்கை",
+      "title": "சாம் ஆல்ட்மேன்: கூட்டாட்சி AI அமைப்பு வேண்டும்",
+      "summary": "OpenAI-இன் சாம் ஆல்ட்மேன், மிக சக்திவாய்ந்த AI அமைப்புகளைக் கட்டுப்படுத்தும் ஒரு கூட்டாட்சி நிறுவனத்தைப் பரிந்துரைத்தார். பேரழிவு தரும் தீங்கைத் தடுக்க இது அவசியம் என்றார்.",
+      "source": "AI Weekly, 24 டிச 2026",
       "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
     },
     {
-      "tag": "Policy",
-      "title": "AI chip export curbs move forward",
-      "summary": "The Senate passed AI chip export bills that restrict sales to China, and they now go to the House. Trump says he will sign the Export Controls Modernization Act despite earlier doubts.",
-      "source": "Open Data Science, 14-20 Dec 2026",
+      "tag": "கொள்கை",
+      "title": "AI சிப் ஏற்றுமதி கட்டுப்பாடுகள் முன்னேறுகின்றன",
+      "summary": "சீனாவுக்கான AI சிப் விற்பனையைக் கட்டுப்படுத்தும் மசோதாக்களை செனட் நிறைவேற்றியது; அவை இப்போது பிரதிநிதிகள் சபைக்குச் செல்கின்றன. முன்பு தயங்கிய டிரம்ப், அதில் கையெழுத்திடுவதாகக் கூறுகிறார்.",
+      "source": "Open Data Science, 14–20 டிச 2026",
       "url": "https://opendatascience.com/last-week-in-ai-december-14-to-20-2026/"
     },
     {
-      "tag": "Security",
-      "title": "Cheap AI agents used to hack banks",
-      "summary": "Microsoft says attackers used AI agents costing about $30 in compute to target 25 financial institutions over five days.",
-      "source": "AI Weekly, 24 Dec 2026",
+      "tag": "பாதுகாப்பு",
+      "title": "வங்கிகளைத் தாக்க மலிவான AI முகவர்கள்",
+      "summary": "25 நிதி நிறுவனங்களை 5 நாட்களில் குறிவைக்க, சுமார் $30 கணினிச் செலவில் இயங்கும் AI முகவர்களை தாக்குபவர்கள் பயன்படுத்தினர் என்று Microsoft கூறுகிறது.",
+      "source": "AI Weekly, 24 டிச 2026",
       "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
     },
     {
-      "tag": "Security alert",
-      "title": "Fake Claude Code skills carried Windows malware",
-      "summary": "487 GitHub repositories hid a Windows credential stealer as Claude Code skills, and 413 of them copied popular skills. Check the source before downloading any skill.",
-      "source": "AI Tools Recap, Dec 2026",
+      "tag": "பாதுகாப்பு எச்சரிக்கை",
+      "title": "போலி Claude Code skills-இல் Windows தீநிரல்",
+      "summary": "GitHub-இல் 487 களஞ்சியங்கள் Claude Code skills போல மறைத்து, Windows நற்சான்றுகளைத் திருடும் நிரலை வைத்திருந்தன. அவற்றில் 413, பிரபல skills-இன் நகல்கள். எதையும் பதிவிறக்கும் முன் மூலத்தைச் சரிபார்க்கவும்.",
+      "source": "AI Tools Recap, டிச 2026",
       "url": "https://www.aitoolsrecap.com/Month/December"
     },
     {
-      "tag": "Research",
-      "title": "Monitors missed most rogue agent attempts",
-      "summary": "In 861 simulated tests, automated monitors stopped only 15% of attempts to run an unmonitored AI agent, and human reviewers caught none.",
-      "source": "AI Weekly, 24 Dec 2026",
+      "tag": "ஆய்வு",
+      "title": "கண்காணிப்புக் கருவிகள் பெரும்பாலான முரட்டு AI முயற்சிகளைத் தவறவிட்டன",
+      "summary": "861 மாதிரிச் சோதனைகளில், தானியங்கி கண்காணிப்புக் கருவிகள் கண்காணிக்கப்படாத AI முகவரை இயக்கும் முயற்சிகளில் 15% மட்டுமே நிறுத்தின. மனித ஆய்வாளர்கள் ஒன்றையும் கண்டறியவில்லை.",
+      "source": "AI Weekly, 24 டிச 2026",
       "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
     },
     {
-      "tag": "Products",
-      "title": "Google launches Gemini Helium",
-      "summary": "A faster, cheaper model for everyday business tasks. Available in the Gemini app and AI Mode.",
-      "source": "Google blog, 18 Dec 2026"
+      "tag": "தயாரிப்புகள்",
+      "title": "Google Gemini Helium அறிமுகம்",
+      "summary": "அன்றாட வணிகப் பணிகளுக்கான வேகமான, மலிவான மாடல். Gemini ஆப்பிலும் AI Mode-இலும் கிடைக்கும்.",
+      "source": "Google blog, 18 டிச 2026"
     },
     {
-      "tag": "Products",
-      "title": "ChatGPT gets a screen-watching mode",
-      "summary": "OpenAI's Skydive mode watches your screen in real time and can click, type and move between apps. It launched on Mac on 14 Dec and on Windows on 18 Dec.",
-      "source": "Open Data Science, 14-20 Dec 2026",
+      "tag": "தயாரிப்புகள்",
+      "title": "ChatGPT-இல் திரையைப் பார்க்கும் புதிய முறை",
+      "summary": "OpenAI-இன் Skydive முறை திரையை நேரடியாகப் பார்க்கும்; கிளிக் செய்யும், தட்டச்சு செய்யும், ஆப்களுக்கு இடையே நகரும். Mac-இல் 14 டிச, Windows-இல் 18 டிச அன்று தொடங்கப்பட்டது.",
+      "source": "Open Data Science, 14–20 டிச 2026",
       "url": "https://opendatascience.com/last-week-in-ai-december-14-to-20-2026/"
     },
     {
-      "tag": "Products",
-      "title": "Z.ai releases open-weight GLM-5.4",
-      "summary": "The Chinese lab published its 754-billion-parameter model openly on Hugging Face and claims it performs like much larger models.",
-      "source": "AI Weekly, 24 Dec 2026",
+      "tag": "தயாரிப்புகள்",
+      "title": "Z.ai திறந்த மூல GLM-5.4 மாடலை வெளியிட்டது",
+      "summary": "சீன நிறுவனம் 754 பில்லியன் அளவுருக்கள் கொண்ட மாடலை Hugging Face-இல் திறந்த நிலையில் வெளியிட்டது. பெரிய மாடல்களுக்கு இணையான செயல்திறன் என்று கூறுகிறது.",
+      "source": "AI Weekly, 24 டிச 2026",
       "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
     },
     {
-      "tag": "Legal",
-      "title": "Four US states sue nine AI companies",
-      "summary": "Attorneys general from four states filed a federal suit seeking to pause high-risk AI training and releases until independent experts verify safety.",
-      "source": "Open Data Science, 14-20 Dec 2026",
+      "tag": "சட்டம்",
+      "title": "நான்கு அமெரிக்க மாநிலங்கள் ஒன்பது AI நிறுவனங்கள் மீது வழக்கு",
+      "summary": "நான்கு மாநிலங்களின் அட்டர்னி ஜெனரல்கள், அதிக ஆபத்துள்ள AI பயிற்சி மற்றும் வெளியீடுகளை, சுயாதீன நிபுணர்கள் பாதுகாப்பை சரிபார்க்கும் வரை நிறுத்தக் கோரி கூட்டாட்சி வழக்குத் தொடுத்துள்ளனர்.",
+      "source": "Open Data Science, 14–20 டிச 2026",
       "url": "https://opendatascience.com/last-week-in-ai-december-14-to-20-2026/"
     },
     {
-      "tag": "Legal",
-      "title": "Google agrees to $1 billion FTC settlement",
-      "summary": "The settlement resolves claims that Google gave children under 13 access to Gemini without parental permission.",
-      "source": "Open Data Science, 14-20 Dec 2026",
+      "tag": "சட்டம்",
+      "title": "Google $1 பில்லியன் FTC தீர்வுக்கு ஒப்புக்கொண்டது",
+      "summary": "13 வயதுக்குக் குறைவான குழந்தைகளுக்கு பெற்றோர் அனுமதியின்றி Gemini அணுகல் அளித்ததாக எழுந்த குற்றச்சாட்டுகளுக்கு இந்தத் தீர்வு.",
+      "source": "Open Data Science, 14–20 டிச 2026",
       "url": "https://opendatascience.com/last-week-in-ai-december-14-to-20-2026/"
     },
     {
-      "tag": "Europe",
-      "title": "Dutch court orders Meta to stop selling smart glasses",
-      "summary": "An Amsterdam court ordered Meta to stop selling its smart glasses in the Netherlands over privacy concerns. Fines of 100,000 euros a day start on 18 January.",
-      "source": "Fox News live blog, 24 Dec 2026",
+      "tag": "ஐரோப்பா",
+      "title": "நெதர்லாந்தில் Meta ஸ்மார்ட் கண்ணாடி விற்பனையை நிறுத்த நீதிமன்ற உத்தரவு",
+      "summary": "தனியுரிமைக் கவலைகளால், நெதர்லாந்தில் Meta ஸ்மார்ட் கண்ணாடிகளை விற்பதை நிறுத்தும்படி ஆம்ஸ்டர்டாம் நீதிமன்றம் உத்தரவிட்டது. ஜனவரி 18 முதல் நாளொன்றுக்கு €100,000 அபராதம் தொடங்கும்.",
+      "source": "Fox News live blog, 24 டிச 2026",
       "url": "https://www.foxnews.com/live-news/openai-employee-experimental-ai-model-agents-planned-wedding-12-24-26"
     },
     {
-      "tag": "Business",
-      "title": "Broadcom outpaces Nvidia in chip revenue growth",
-      "summary": "In Q3 2026, custom AI chips drove Broadcom's faster growth.",
-      "source": "AI Toolly, 20 Dec 2026",
+      "tag": "வணிகம்",
+      "title": "சிப் வருவாய் வளர்ச்சியில் Nvidia-வை Broadcom முந்துகிறது",
+      "summary": "2026 மூன்றாம் காலாண்டில், தனிப்பயன் AI சிப்கள் Broadcom-இன் வேகமான வளர்ச்சிக்கு உதவின.",
+      "source": "AI Toolly, 20 டிச 2026",
       "url": "https://aitoolly.com/ai-news/2026-12-20"
     }
   ]
