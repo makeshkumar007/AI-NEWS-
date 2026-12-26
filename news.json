@@ -1,0 +1,88 @@
+{
+  "updated": "26 Dec 2026",
+  "items": [
+    {
+      "tag": "Policy",
+      "title": "Altman calls for a federal AI agency",
+      "summary": "OpenAI's Sam Altman suggested a federal agency that would limit the most capable AI systems, which could cause catastrophic harm.",
+      "source": "AI Weekly, 24 Dec 2026",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
+    },
+    {
+      "tag": "Policy",
+      "title": "AI chip export curbs move forward",
+      "summary": "The Senate passed AI chip export bills that restrict sales to China, and they now go to the House. Trump says he will sign the Export Controls Modernization Act despite earlier doubts.",
+      "source": "Open Data Science, 14-20 Dec 2026",
+      "url": "https://opendatascience.com/last-week-in-ai-december-14-to-20-2026/"
+    },
+    {
+      "tag": "Security",
+      "title": "Cheap AI agents used to hack banks",
+      "summary": "Microsoft says attackers used AI agents costing about $30 in compute to target 25 financial institutions over five days.",
+      "source": "AI Weekly, 24 Dec 2026",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
+    },
+    {
+      "tag": "Security alert",
+      "title": "Fake Claude Code skills carried Windows malware",
+      "summary": "487 GitHub repositories hid a Windows credential stealer as Claude Code skills, and 413 of them copied popular skills. Check the source before downloading any skill.",
+      "source": "AI Tools Recap, Dec 2026",
+      "url": "https://www.aitoolsrecap.com/Month/December"
+    },
+    {
+      "tag": "Research",
+      "title": "Monitors missed most rogue agent attempts",
+      "summary": "In 861 simulated tests, automated monitors stopped only 15% of attempts to run an unmonitored AI agent, and human reviewers caught none.",
+      "source": "AI Weekly, 24 Dec 2026",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
+    },
+    {
+      "tag": "Products",
+      "title": "Google launches Gemini Helium",
+      "summary": "A faster, cheaper model for everyday business tasks. Available in the Gemini app and AI Mode.",
+      "source": "Google blog, 18 Dec 2026"
+    },
+    {
+      "tag": "Products",
+      "title": "ChatGPT gets a screen-watching mode",
+      "summary": "OpenAI's Skydive mode watches your screen in real time and can click, type and move between apps. It launched on Mac on 14 Dec and on Windows on 18 Dec.",
+      "source": "Open Data Science, 14-20 Dec 2026",
+      "url": "https://opendatascience.com/last-week-in-ai-december-14-to-20-2026/"
+    },
+    {
+      "tag": "Products",
+      "title": "Z.ai releases open-weight GLM-5.4",
+      "summary": "The Chinese lab published its 754-billion-parameter model openly on Hugging Face and claims it performs like much larger models.",
+      "source": "AI Weekly, 24 Dec 2026",
+      "url": "https://aiweekly.co/ai-news-today/edition/2026-12-24"
+    },
+    {
+      "tag": "Legal",
+      "title": "Four US states sue nine AI companies",
+      "summary": "Attorneys general from four states filed a federal suit seeking to pause high-risk AI training and releases until independent experts verify safety.",
+      "source": "Open Data Science, 14-20 Dec 2026",
+      "url": "https://opendatascience.com/last-week-in-ai-december-14-to-20-2026/"
+    },
+    {
+      "tag": "Legal",
+      "title": "Google agrees to $1 billion FTC settlement",
+      "summary": "The settlement resolves claims that Google gave children under 13 access to Gemini without parental permission.",
+      "source": "Open Data Science, 14-20 Dec 2026",
+      "url": "https://opendatascience.com/last-week-in-ai-december-14-to-20-2026/"
+    },
+    {
+      "tag": "Europe",
+      "title": "Dutch court orders Meta to stop selling smart glasses",
+      "summary": "An Amsterdam court ordered Meta to stop selling its smart glasses in the Netherlands over privacy concerns. Fines of 100,000 euros a day start on 18 January.",
+      "source": "Fox News live blog, 24 Dec 2026",
+      "url": "https://www.foxnews.com/live-news/openai-employee-experimental-ai-model-agents-planned-wedding-12-24-26"
+    },
+    {
+      "tag": "Business",
+      "title": "Broadcom outpaces Nvidia in chip revenue growth",
+      "summary": "In Q3 2026, custom AI chips drove Broadcom's faster growth.",
+      "source": "AI Toolly, 20 Dec 2026",
+      "url": "https://aitoolly.com/ai-news/2026-12-20"
+    }
+  ]
+}

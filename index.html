@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#0f172a">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-title" content="AI News">
+<link rel="manifest" href="manifest.json">
+<link rel="icon" href="icon-192.png">
+<link rel="apple-touch-icon" href="icon-512.png">
+<title>AI News Daily</title>
+<style>
+  :root {
+    --bg: #f8fafc; --card: #ffffff; --text: #0f172a;
+    --muted: #64748b; --accent: #2563eb; --border: #e2e8f0;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #0f172a; --card: #1e293b; --text: #f1f5f9;
+      --muted: #94a3b8; --accent: #60a5fa; --border: #334155;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+    background: var(--bg);
+    color: var(--text);
+    padding: 0 16px 24px;
+    padding-top: calc(env(safe-area-inset-top) + 8px);
+  }
+  header { padding: 16px 0 8px; }
+  h1 { font-size: 1.5rem; margin: 0 0 4px; }
+  .date { color: var(--muted); font-size: 0.9rem; }
+  .card {
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    padding: 16px;
+    margin: 12px 0;
+  }
+  .tag {
+    display: inline-block;
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--accent);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+  .card h2 { font-size: 1.05rem; margin: 6px 0; line-height: 1.35; }
+  .card p { margin: 0 0 8px; line-height: 1.5; font-size: 0.95rem; }
+  .source { font-size: 0.8rem; color: var(--muted); }
+  .source a { color: var(--accent); }
+  .empty { color: var(--muted); text-align: center; padding: 40px 0; }
+  footer {
+    color: var(--muted);
+    font-size: 0.8rem;
+    text-align: center;
+    margin-top: 20px;
+    line-height: 1.5;
+  }
+</style>
+</head>
+<body>
+<header>
+  <h1>AI News Daily</h1>
+  <div class="date" id="date">Loading...</div>
+</header>
+
+<main id="list"></main>
+
+<footer>
+  Updates automatically every morning (8 AM IST).<br>
+  To install on Android: Chrome menu, then "Add to Home screen".
+</footer>
+
+<script>
+  const dateEl = document.getElementById("date");
+  const list = document.getElementById("list");
+
+  function render(items) {
+    list.innerHTML = "";
+    if (!items || items.length === 0) {
+      const empty = document.createElement("p");
+      empty.className = "empty";
+      empty.textContent = "No recent stories yet. Check back later.";
+      list.appendChild(empty);
+      return;
+    }
+    items.forEach(function (item) {
+      const card = document.createElement("article");
+      card.className = "card";
+
+      const tag = document.createElement("span");
+      tag.className = "tag";
+      tag.textContent = item.tag || "AI";
+
+      const title = document.createElement("h2");
+      title.textContent = item.title;
+
+      const summary = document.createElement("p");
+      summary.textContent = item.summary || "";
+
+      const source = document.createElement("div");
+      source.className = "source";
+      if (item.url) {
+        const link = document.createElement("a");
+        link.href = item.url;
+        link.target = "_blank";
+        link.rel = "noopener";
+        link.textContent = item.source;
+        source.appendChild(link);
+      } else {
+        source.textContent = item.source || "";
+      }
+
+      card.append(tag, title, summary, source);
+      list.appendChild(card);
+    });
+  }
+
+  // news.json is rebuilt every day by GitHub Actions.
+  fetch("news.json", { cache: "no-store" })
+    .then(function (res) {
+      if (!res.ok) throw new Error("HTTP " + res.status);
+      return res.json();
+    })
+    .then(function (data) {
+      dateEl.textContent = "Updated " + data.updated;
+      render(data.items);
+    })
+    .catch(function () {
+      dateEl.textContent = "Could not load news. Try again later.";
+    });
+
+  if ("serviceWorker" in navigator) {
+    navigator.serviceWorker.register("sw.js");
+  }
+</script>
+</body>
+</html>
